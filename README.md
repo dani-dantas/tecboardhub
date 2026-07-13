@@ -149,6 +149,6 @@ Algumas melhorias planejadas para aproximar o projeto de um produto real:
 
 ## Sobre Mim
 
-Este projeto representa minha evolução como desenvolvedor front-end: saindo da simples reprodução visual e entrando em organização de estado, composição de componentes e pensamento de produto.
+Este projeto representa minha evolução como desenvolvedora front-end: saindo da simples reprodução visual e entrando em organização de estado, composição de componentes e pensamento de produto.
 
 Busco oportunidades onde eu possa continuar crescendo, contribuir com código limpo e aprender com times que valorizam qualidade, colaboração e entrega consistente.
